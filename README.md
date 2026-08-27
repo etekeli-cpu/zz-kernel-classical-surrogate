@@ -4,7 +4,7 @@
 
 # Closed-form classical surrogate for the ZZ quantum feature map
 
-Code and data for *"The ZZ feature map induces a signless-Laplacian metric: a closed-form classical surrogate for quantum kernel regression"* (Tekeli, 2026), submitted to *PeerJ Computer Science*.
+Code and data for *"The ZZ feature map induces a signless-Laplacian metric: a closed-form classical surrogate for quantum kernel regression"* (Tekeli, 2026).
 
 We derive the metric induced by the ZZ feature map in the small-bandwidth
 regime, $M = I + \pi^{2}Q$ with $Q$ the signless Laplacian of the
@@ -92,7 +92,7 @@ it, or place it on the Zenodo record only.
 @article{tekeli2026,
   author  = {Tekeli, Erkut},
   title   = {[TITLE]},
-  journal = {PeerJ Computer Science},
+  journal = {draft},
   year    = {2026},
   doi     = {[DOI]}
 }
@@ -103,18 +103,3 @@ it, or place it on the Zenodo record only.
 Code: MIT. Analysis outputs: CC BY 4.0.
 
 ---
-
-# Gönderim öncesi kontrol listesi
-
-- [ ] Temiz bir sanal ortamda `pip install -r requirements.txt` + her komutu
-      **sıfırdan** koştur. Veri indirme, `--resume` mantığı ve import
-      yolları çalışıyor mu?
-- [ ] `t3_twin_robustness.py` ve `s_threshold_full.py`, `edf_study_v3.py`'yi
-      `exec` ile okuyor ve **aynı dizinde** olmasını bekliyor. `src/`
-      altında bu çalışır; farklı yerleştirirsen kırılır.
-- [ ] README'deki tablo değerlerinden ikisini üçünü yeni koşuyla doğrula.
-- [ ] `requirements.txt`'e sürüm sabitle (`qiskit==...`) — Qiskit API'si hızlı
-      değişiyor ve `ZZFeatureMap` konvansiyonu makalenin merkezinde.
-- [ ] Zenodo: GitHub deposunu bağla, sürüm etiketle (`v1.0`), DOI al, DOI'yi
-      makalenin Data Availability bölümüne yaz.
-- [ ] LICENSE dosyası ekle.
