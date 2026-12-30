@@ -117,7 +117,7 @@ Analysis outputs are in `results/`. For Figure 3 pass
   author  = {Tekeli, Erkut},
   title   = {A closed-form classical surrogate for the ZZ quantum feature map (code)},
   year    = {2026},
-  doi     = {10.5281/zenodo.21978922}
+  doi     = {10.5281/zenodo.21978921}
 }
 ```
 
