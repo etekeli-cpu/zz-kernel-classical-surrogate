@@ -35,7 +35,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-_src = open(os.path.join(_HERE, "edf_study_v2.py")).read()
+_src = open(os.path.join(_HERE, "edf_study_v3.py")).read()
 exec(_src[:_src.index("def main()")])                       # noqa: S102
 sys.path.insert(0, _HERE)
 from t3_twin_robustness import (MODES, M_analytic, edges,    # noqa: E402

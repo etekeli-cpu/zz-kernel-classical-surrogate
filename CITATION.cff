@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: A closed-form classical surrogate for the ZZ quantum feature map (code)
+version: V2.0
+date-released: "2026-12-30"
+authors:
+  - family-names: Tekeli
+    given-names: Erkut
+    affiliation: Muğla Sıtkı Koçman University
+license: MIT
+repository-code: https://github.com/etekeli-cpu/zz-kernel-classical-surrogate

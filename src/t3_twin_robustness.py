@@ -38,7 +38,7 @@ from sklearn.preprocessing import StandardScaler
 
 # --- helpers from the main study (loaders, QuantumFeatureMap, cv_scores,
 #     eig_path, is_degenerate, LAM_GRID, BW_GRID) ---------------------------
-_SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "edf_study_v2.py")
+_SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "edf_study_v3.py")
 _src = open(_SRC).read()
 exec(_src[:_src.index("def main()")])          # noqa: S102
 
@@ -136,7 +136,7 @@ def run_task(X0, ys, dsname, mode, rep, k, topo, test_size=0.3):
     Ks = {}
     for bw in BW_GRID:
         S1, S2 = fm.states(Zn * bw), fm.states(Zen * bw)
-        Ks[("Kuantum", bw)] = (fm.kernel(S1, S1), fm.kernel(S2, S1))
+        Ks[("Quantum", bw)] = (fm.kernel(S1, S1), fm.kernel(S2, S1))
         Ks[("Twin", bw)] = (k_twin(Zn, Zn, M, bw), k_twin(Zen, Zn, M, bw))
 
     rows = []
@@ -161,7 +161,7 @@ def run_task(X0, ys, dsname, mode, rep, k, topo, test_size=0.3):
             rec[f"{tag}_bw"] = best[3]
         # classicality diagnostic, at the bandwidth the quantum kernel selected
         if np.isfinite(rec.get("q_bw", np.nan)):
-            rec["r2_quad"] = quad_r2(Ks[("Kuantum", rec["q_bw"])][0], Zn)
+            rec["r2_quad"] = quad_r2(Ks[("Quantum", rec["q_bw"])][0], Zn)
         rows.append(rec)
     return rows
 
